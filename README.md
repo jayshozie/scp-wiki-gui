@@ -1,3 +1,3 @@
-# SCP Wiki GUI
+# SCP GUI
 
-An unofficial GUI for the SCP Wiki written in Rust
+An unofficial GUI for the SCP Wiki written in Rust.

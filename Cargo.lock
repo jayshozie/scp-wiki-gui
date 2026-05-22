@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "scp-wiki-gui"
+name = "scp-gui"
 version = "0.1.0"
